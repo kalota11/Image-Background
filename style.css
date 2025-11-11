@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container {  /* Fixed spelling */
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f4f8;
+}
+
+.img-box {
+  margin: auto;
+  line-height: 0;
+  background-image: url(Images/transparent\ bac.jpg);
+  overflow: hidden;
+  position: relative;
+}
+
+.img-wrap {
+    width: 20px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+}
+
+span {
+    width: 1px;
+  height: 100%;
+  cursor: ew-resize;
+  background: #fff;
+  position: absolute;
+  left: 20px;
+  top: 0;
+}
+
+.arrow {
+     width: 40px;
+     position: absolute;
+     top: 50%;
+      margin-left: -103%;
+      margin-top: -20px;
+}
